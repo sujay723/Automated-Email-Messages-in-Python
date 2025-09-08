@@ -38,3 +38,5 @@ You **must generate an App Password**:
 sender = "your_email@yahoo.com"
 password = "your_app_password"   # NOT your real password!
 recipient = "receiver_email@example.com"
+
+**Sujay Roy**
